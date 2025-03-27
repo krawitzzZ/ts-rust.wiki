@@ -88,8 +88,8 @@ Ensure you have TypeScript installed in your project, as this library relies on 
 Here are some quick examples to get you started. For detailed documentation, see:
 
 - [TypeDoc documentation](https://krawitzzz.github.io/ts-rust/)
-- [Option README](../wiki/_media/README)
-- [Result README](../wiki/_media/README-1)
+- [Option README](https://github.com/krawitzzZ/ts-rust/tree/main/packages/std/src/option)
+- [Result README](https://github.com/krawitzzZ/ts-rust/tree/main/packages/std/src/result)
 
 ### Handling Optional Values with `Option<T>`
 
@@ -169,4 +169,4 @@ We welcome contributions! If you find a bug or have a feature request:
 2. Open a new issue with a clear title, description, and reproduction steps (if applicable).
 3. For code contributions, fork the repo, create a branch, and submit a pull request.
 
-Please follow the [code of conduct](../wiki/_media/CODE_OF_CONDUCT) when interacting with the project.
+Please follow the [code of conduct](https://github.com/krawitzzZ/ts-rust/blob/main/CODE_OF_CONDUCT.md) when interacting with the project.
